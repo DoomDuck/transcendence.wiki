@@ -44,5 +44,3 @@
 - Provide **customization options** (power-ups, maps...) **or** play [the original](https://en.wikipedia.org/wiki/Pong)
 - Be [responsive](https://en.wikipedia.org/wiki/Responsive_web_design)
 - Let users spectate live games
-
-For more details see the [subject](https://cdn.intra.42.fr/pdf/pdf/52629/en.subject.pdf)
