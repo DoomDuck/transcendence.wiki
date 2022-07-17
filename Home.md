@@ -45,4 +45,4 @@
 - Be [responsive](https://en.wikipedia.org/wiki/Responsive_web_design)
 - Let users spectate live games
 
-For more details see the [subject](https://cdn.intra.42.fr/pdf/pdf/49972/en.subject.pdf)
+For more details see the [subject](https://cdn.intra.42.fr/pdf/pdf/52629/en.subject.pdf)
