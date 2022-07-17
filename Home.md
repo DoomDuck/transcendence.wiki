@@ -14,17 +14,21 @@
 
 ### Security
 - Encrypt **every** password
+- Server must be safe from SQL injections
 - Server-side verify user input and forms
+- Credentials (API keys, etc..) must be in a gitignored `.env` file
 
 ### User Account
 - Use [42's](https://api.intra.42.fr/apidoc) [OAuth](https://fr.wikipedia.org/wiki/OAuth) login system
 - Provide each user:
   - A **unique** username
-  - A replacable the default avatar
+  - A replaceable default avatar
   - Optional [2-factor authentification](https://en.wikipedia.org/wiki/Multi-factor_authentication)
   - A [friend](https://en.wikipedia.org/wiki/Friendship)'s list
+  - Stats (wins/losses, achievements...) *visible on user profile*
 - Let users see friend's status
-- Have a **match history** visible by every user
+- A ranking system
+- Have a **match history** visible by every user (with 1v1s, ladder,...)
 
 ### Chat
 - Provide each user the ability to:
@@ -33,7 +37,7 @@
   - Block users
   - Manage owned channels with:
     - An access password
-    - Set users as administrators (who can ban and mute)
+    - Set users as administrators (who can ban and mute with timeout)
   - Invite people to play in chat
   - Access user profiles in chat
 
